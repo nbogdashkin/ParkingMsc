@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Парковки Москвы</title>
+    <meta name="color-scheme" content="light dark" />
+    <style>
+      html, body { height: 100%; margin: 0; }
+      .wrap { position: fixed; inset: 0; }
+      .safe { position: absolute; inset: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+      .map { position: absolute; inset: 0; }
+    </style>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="safe">
+        <div class="map">
+          <script type="text/javascript" charset="utf-8" async
+            src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A9af508c1a5c173ca312fd71081aaab6f8067376e446fe6dc251355849401fad4&width=100%25&height=100%25&lang=ru_RU&scroll=true">
+          </script>
+        </div>
+      </div>
+    </div>
+    <script>
+      try { Telegram.WebApp.expand(); } catch (e) {}
+    </script>
+  </body>
+</html>
